@@ -1,0 +1,12 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+# Visual Studio temporary files
+.vs/
+**/.vs/
+
+# Build output folders
+**/bin/
+**/obj/
